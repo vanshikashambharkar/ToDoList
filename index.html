@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"/>
+    <!-- <link rel="stylesheet" href="secondstyle.css"/> -->
+    <script src="https://kit.fontawesome.com/08ad0c739d.js" crossorigin="anonymous"></script>
+    <title>ToDo</title>
+</head>
+<body>
+
+    <div class="main">
+        <h1 class="heading">TODO APPLICATION</h1>
+        <input id="userInput" class="input-box" type="text" placeholder="Enter your task...">
+        <button class="btnAdd" onclick="onAddTodo()">ADD</button>
+        <p id="msg"></p>
+        <div class="root-container">
+            <h3>List your task</h3>
+            
+            <ul style="list-style: none;" id="root"></ul>
+        </div>
+
+        <button class="btnSave" onclick="onSave()">Save</button>
+    </div>
+    
+    <script src="index.js"></script>
+</body>
+</html>
